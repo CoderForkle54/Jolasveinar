@@ -1,0 +1,13 @@
+{
+  "itemGroup.jolasveinar": "Example Mod Tab",
+  "block.jolasveinar.example_block": "Example Block",
+  "item.jolasveinar.example_item": "Example Item",
+
+  "jolasveinar.configuration.title": "Jolasveinar Configs",
+  "jolasveinar.configuration.section.jolasveinar.common.toml": "Jolasveinar Configs",
+  "jolasveinar.configuration.section.jolasveinar.common.toml.title": "Jolasveinar Configs",
+  "jolasveinar.configuration.items": "Item List",
+  "jolasveinar.configuration.logDirtBlock": "Log Dirt Block",
+  "jolasveinar.configuration.magicNumberIntroduction": "Magic Number Text",
+  "jolasveinar.configuration.magicNumber": "Magic Number"
+}
