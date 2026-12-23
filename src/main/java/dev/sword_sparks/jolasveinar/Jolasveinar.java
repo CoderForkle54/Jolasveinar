@@ -60,7 +60,6 @@ public final class Jolasveinar {
             BLOCK_ENTITIES.register("placed_boots", () ->
                     BlockEntityType.Builder.of(PlacedBootsBlockEntity::new, PLACED_BOOTS.get()).build(null));
 
-    // Your own creative tab.
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> JOLASVEINAR_COLLECTION =
             CREATIVE_MODE_TABS.register("jolasveinar_collection", () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.jolasveinar.collection"))
