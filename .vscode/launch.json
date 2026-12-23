@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - Jolasveinar",
+        "order": 0
+      },
+      "projectName": "Jolasveinar",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003djolasveinar%%C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - Jolasveinar",
+        "order": 1
+      },
+      "projectName": "Jolasveinar",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003djolasveinar%%C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - Jolasveinar",
+        "order": 2
+      },
+      "projectName": "Jolasveinar",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003djolasveinar%%C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - Jolasveinar",
+        "order": 3
+      },
+      "projectName": "Jolasveinar",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003djolasveinar%%C:\\Users\\CCR\\Documents\\GitHub\\Jolasveinar\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}
