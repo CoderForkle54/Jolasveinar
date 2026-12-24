@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north,contents=empty":    { "model": "jolasveinar:block/placed_boots" },
+    "facing=east,contents=empty":     { "model": "jolasveinar:block/placed_boots", "y": 90 },
+    "facing=south,contents=empty":    { "model": "jolasveinar:block/placed_boots", "y": 180 },
+    "facing=west,contents=empty":     { "model": "jolasveinar:block/placed_boots", "y": 270 },
+    "facing=north,contents=offering": { "model": "jolasveinar:block/placed_boots_offering" },
+    "facing=east,contents=offering":  { "model": "jolasveinar:block/placed_boots_offering", "y": 90 },
+    "facing=south,contents=offering": { "model": "jolasveinar:block/placed_boots_offering", "y": 180 },
+    "facing=west,contents=offering":  { "model": "jolasveinar:block/placed_boots_offering", "y": 270 },
+    "facing=north,contents=gift":     { "model": "jolasveinar:block/placed_boots_gift" },
+    "facing=east,contents=gift":      { "model": "jolasveinar:block/placed_boots_gift", "y": 90 },
+    "facing=south,contents=gift":     { "model": "jolasveinar:block/placed_boots_gift", "y": 180 },
+    "facing=west,contents=gift":      { "model": "jolasveinar:block/placed_boots_gift", "y": 270 },
+    "facing=north,contents=potato":   { "model": "jolasveinar:block/placed_boots_potato" },
+    "facing=east,contents=potato":    { "model": "jolasveinar:block/placed_boots_potato", "y": 90 },
+    "facing=south,contents=potato":   { "model": "jolasveinar:block/placed_boots_potato", "y": 180 },
+    "facing=west,contents=potato":    { "model": "jolasveinar:block/placed_boots_potato", "y": 270 }
+  }
+}
