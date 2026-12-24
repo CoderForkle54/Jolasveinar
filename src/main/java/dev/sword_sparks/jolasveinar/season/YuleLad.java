@@ -11,10 +11,10 @@ import java.util.Locale;
  * (12 December in the traditional calendar).
  */
 public enum YuleLad {
-    STEKKJARSTAUR(1, "Stekkjarstaur", "Sheepfold-Claw", Items.WHITE_WOOL),
+    STEKKJARSTAUR(1, "Stekkjarstaur", "Sheepfold-Claw", Items.STRING),
     GILJAGAUR(2, "Giljagaur", "Gully-Gawk", Items.WHEAT),
     STUFUR(3, "Stúfur", "Stubby", Items.BREAD),
-    THVORUSLEIKIR(4, "Þvörusleikir", "Spoon-Licker", Items.WOODEN_SPOON),
+    THVORUSLEIKIR(4, "Þvörusleikir", "Spoon-Licker", Items.STICK),
     POTTASKEFILL(5, "Pottaskefill", "Pot-Scraper", Items.BUCKET),
     ASKASLEIKIR(6, "Askasleikir", "Bowl-Licker", Items.BOWL),
     HURDASKELLIR(7, "Hurðaskellir", "Door-Slammer", Items.OAK_DOOR),
