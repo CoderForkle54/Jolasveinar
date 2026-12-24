@@ -77,7 +77,16 @@ public class ShoeBlockEntity extends BlockEntity {
         offering = input.read("Offering", ItemStack.OPTIONAL_CODEC).orElse(ItemStack.EMPTY);
         gift = input.read("Gift", ItemStack.OPTIONAL_CODEC).orElse(ItemStack.EMPTY);
         resolvedNightKey = input.getLongOr("ResolvedNightKey", Long.MIN_VALUE);
-        owner = input.getStringOr("Owner", "").isEmpty() ? null : UUID.fromString(input.getStringOr("Owner", ""));
+
+        String ownerString = input.getStringOr("Owner", "");
+        owner = null;
+        if (!ownerString.isEmpty()) {
+            try {
+                owner = UUID.fromString(ownerString);
+            } catch (IllegalArgumentException ignored) {
+                // corrupt owner tag: drop it rather than crash the chunk load
+            }
+        }
     }
 
     // ---- ticking / resolution ---------------------------------------------
