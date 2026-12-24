@@ -75,7 +75,7 @@ public final class Jolasveinar {
         BLOCK_ENTITIES.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);
 
-        modContainer.registerConfig(ModConfig.Type.SERVER, JolasveinarConfig.SPEC, "jolasveinar-server.toml");
+        modContainer.registerConfig(ModConfig.Type.SYNCED, JolasveinarConfig.SPEC, "jolasveinar-synced.toml");
 
         NeoForge.EVENT_BUS.addListener(JolasveinarCommands::register);
         NeoForge.EVENT_BUS.addListener(BootsPlacement::onRightClickBlock);
