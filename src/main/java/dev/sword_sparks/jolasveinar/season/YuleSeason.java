@@ -25,9 +25,9 @@ public final class YuleSeason {
         return offset + 1;
     }
 
-    /** Full in-game days elapsed; increments at dawn (dayTime 0). */
+    /** Full in-game days elapsed; increments at dawn. */
     public static long gameDay(Level level) {
-        return Math.floorDiv(level.getDayTime(), TICKS_PER_DAY);
+        return Math.floorDiv(level.getOverworldClockTime(), TICKS_PER_DAY);
     }
 
     /**
@@ -36,12 +36,12 @@ public final class YuleSeason {
      * following day until the next nightfall.
      */
     public static long gameNight(Level level) {
-        return Math.floorDiv(level.getDayTime() + (TICKS_PER_DAY - NIGHT_START), TICKS_PER_DAY);
+        return Math.floorDiv(level.getOverworldClockTime() + (TICKS_PER_DAY - NIGHT_START), TICKS_PER_DAY);
     }
 
     /** True while the sun is down (Minecraft's 13000..23000 window). */
     public static boolean isNight(Level level) {
-        long t = Math.floorMod(level.getDayTime(), TICKS_PER_DAY);
+        long t = Math.floorMod(level.getOverworldClockTime(), TICKS_PER_DAY);
         return t >= NIGHT_START && t < DAWN_END;
     }
 }
