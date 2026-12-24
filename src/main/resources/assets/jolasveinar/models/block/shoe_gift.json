@@ -1,0 +1,60 @@
+{
+  "textures": {
+    "upper": "minecraft:block/brown_wool",
+    "sole": "minecraft:block/white_wool",
+    "present": "minecraft:block/red_wool",
+    "ribbon": "minecraft:block/yellow_wool",
+    "particle": "minecraft:block/brown_wool"
+  },
+  "elements": [
+    {
+      "from": [4, 0, 4], "to": [12, 1, 12],
+      "faces": {
+        "down":  { "texture": "#sole" },
+        "up":    { "texture": "#upper" },
+        "north": { "texture": "#upper" },
+        "south": { "texture": "#upper" },
+        "east":  { "texture": "#upper" },
+        "west":  { "texture": "#upper" }
+      }
+    },
+    {
+      "from": [5, 1, 7], "to": [11, 4, 12],
+      "faces": {
+        "down":  { "texture": "#sole" },
+        "up":    { "texture": "#upper" },
+        "north": { "texture": "#upper" },
+        "south": { "texture": "#upper" },
+        "east":  { "texture": "#upper" },
+        "west":  { "texture": "#upper" }
+      }
+    },
+    {
+      "from": [6, 2, 4], "to": [10, 6, 8],
+      "faces": {
+        "down":  { "texture": "#present" },
+        "up":    { "texture": "#present" },
+        "north": { "texture": "#present" },
+        "south": { "texture": "#present" },
+        "east":  { "texture": "#present" },
+        "west":  { "texture": "#present" }
+      }
+    },
+    {
+      "from": [7.5, 2, 3.75], "to": [8.5, 6.25, 8.25],
+      "faces": {
+        "down":  { "texture": "#ribbon" },
+        "up":    { "texture": "#ribbon" },
+        "north": { "texture": "#ribbon" },
+        "south": { "texture": "#ribbon" },
+        "east":  { "texture": "#ribbon" },
+        "west":  { "texture": "#ribbon" }
+      }
+    }
+  ],
+  "display": {
+    "gui":    { "rotation": [30, 225, 0], "translation": [0, -1.5, 0], "scale": [0.7, 0.7, 0.7] },
+    "ground": { "rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.4, 0.4, 0.4] },
+    "hand":   { "rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5] }
+  }
+}
