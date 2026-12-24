@@ -7,7 +7,6 @@ import dev.sword_sparks.jolasveinar.block.ShoeBlock;
 import dev.sword_sparks.jolasveinar.block.ShoeBlockEntity;
 import dev.sword_sparks.jolasveinar.client.ClientSetup;
 import dev.sword_sparks.jolasveinar.command.JolasveinarCommands;
-import dev.sword_sparks.jolasveinar.config.JolasveinarConfig;
 import dev.sword_sparks.jolasveinar.event.BootsPlacement;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
