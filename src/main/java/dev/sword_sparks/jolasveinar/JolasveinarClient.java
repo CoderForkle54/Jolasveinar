@@ -18,6 +18,6 @@ public class JolasveinarClient {
 
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
-        Jolasveinar.LOGGER.debug("Hi User, Jólasveinar client ready");
+        Jolasveinar.LOGGER.debug("Jólasveinar client ready");
     }
 }
