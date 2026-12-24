@@ -27,6 +27,8 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.slf4j.Logger;
 
+import java.util.Set;
+
 @Mod(Jolasveinar.MOD_ID)
 public final class Jolasveinar {
 
@@ -42,22 +44,22 @@ public final class Jolasveinar {
 
     // The shoe block, its item, and its block entity.
     public static final DeferredBlock<ShoeBlock> SHOE =
-            BLOCKS.registerBlock("shoe", ShoeBlock::new, ShoeBlock.defaultProperties());
+            BLOCKS.registerBlock("shoe", ShoeBlock::new, ShoeBlock::defaultProperties);
 
     public static final DeferredItem<BlockItem> SHOE_ITEM =
             ITEMS.registerSimpleBlockItem("shoe", SHOE);
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ShoeBlockEntity>> SHOE_ENTITY =
             BLOCK_ENTITIES.register("shoe", () ->
-                    BlockEntityType.Builder.of(ShoeBlockEntity::new, SHOE.get()).build(null));
+                    new BlockEntityType<>(ShoeBlockEntity::new, Set.of(SHOE.get())));
 
     // Placed boots: block + block entity only, no item of its own.
     public static final DeferredBlock<PlacedBootsBlock> PLACED_BOOTS =
-            BLOCKS.registerBlock("placed_boots", PlacedBootsBlock::new, PlacedBootsBlock.defaultProperties());
+            BLOCKS.registerBlock("placed_boots", PlacedBootsBlock::new, PlacedBootsBlock::defaultProperties);
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PlacedBootsBlockEntity>> PLACED_BOOTS_ENTITY =
             BLOCK_ENTITIES.register("placed_boots", () ->
-                    BlockEntityType.Builder.of(PlacedBootsBlockEntity::new, PLACED_BOOTS.get()).build(null));
+                    new BlockEntityType<>(PlacedBootsBlockEntity::new, Set.of(PLACED_BOOTS.get())));
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> JOLASVEINAR_COLLECTION =
             CREATIVE_MODE_TABS.register("jolasveinar_collection", () -> CreativeModeTab.builder()
@@ -73,12 +75,12 @@ public final class Jolasveinar {
         BLOCK_ENTITIES.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);
 
-        modContainer.registerConfig(ModConfig.Type.COMMON, JolasveinarConfig.SPEC, "jolasveinar-common.toml");
+        modContainer.registerConfig(ModConfig.Type.SERVER, JolasveinarConfig.SPEC, "jolasveinar-server.toml");
 
         NeoForge.EVENT_BUS.addListener(JolasveinarCommands::register);
         NeoForge.EVENT_BUS.addListener(BootsPlacement::onRightClickBlock);
 
-        if (FMLEnvironment.dist == Dist.CLIENT) {
+        if (FMLEnvironment.getDist() == Dist.CLIENT) {
             ClientSetup.register(modEventBus);
         }
     }
