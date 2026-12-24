@@ -8,6 +8,8 @@ import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.permissions.Permission;
+import net.minecraft.server.permissions.PermissionLevel;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
 public final class JolasveinarCommands {
@@ -17,7 +19,9 @@ public final class JolasveinarCommands {
         CommandDispatcher<CommandSourceStack> dispatcher = event.getDispatcher();
 
         dispatcher.register(Commands.literal("jolasveinar")
-                .requires(src -> src.hasPermission(JolasveinarConfig.commandPermissionLevel()))
+                .requires(src -> src.permissions().hasPermission(
+                        new Permission.HasCommandLevel(
+                                PermissionLevel.byId(JolasveinarConfig.commandPermissionLevel()))))
                 .then(Commands.literal("start").executes(ctx -> {
                     ServerLevel level = ctx.getSource().getLevel();
                     SeasonClock.get(level).startAtNextNightfall(level);
