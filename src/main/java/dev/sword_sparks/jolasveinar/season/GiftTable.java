@@ -1,10 +1,10 @@
 package dev.sword_sparks.jolasveinar.season;
 
 import dev.sword_sparks.jolasveinar.Jolasveinar;
-import dev.sword_sparks.jolasveinar.Tags;
 import dev.sword_sparks.jolasveinar.JolasveinarConfig;
+import dev.sword_sparks.jolasveinar.Tags;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -23,7 +23,7 @@ public final class GiftTable {
     private static List<Item> premiumPool() {
         List<Item> pool = new ArrayList<>();
         for (String id : JolasveinarConfig.premiumGiftIds()) {
-            ResourceLocation rl = ResourceLocation.tryParse(id);
+            Identifier rl = Identifier.tryParse(id);
             if (rl == null) continue;
             BuiltInRegistries.ITEM.getOptional(rl).ifPresent(pool::add);
         }
