@@ -24,7 +24,7 @@ version="${mod_version}" #mandatory
 displayName="${mod_name}" #mandatory
 
 # A URL to query for updates for this mod. See the JSON update specification https://docs.neoforged.net/docs/misc/updatechecker/
-#updateJSONURL="https://change.me.example.invalid/updates.json" #optional
+updateJSONURL="https://raw.githubusercontent.com/CoderForkle54/Sword_Sparks_Moding/refs/heads/main/versions/jolasveinar.json" #optional
 
 # A URL for the "homepage" for this mod, displayed in the mod UI
 #displayURL="https://change.me.to.your.mods.homepage.example.invalid/" #optional
@@ -40,7 +40,7 @@ authors="Sword_Sparks"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+We left the shoes out and hoped for more. Something answered... and it brought the rest of the island with it.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
