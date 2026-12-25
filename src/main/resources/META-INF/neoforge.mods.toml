@@ -33,7 +33,7 @@ updateJSONURL="https://raw.githubusercontent.com/CoderForkle54/Sword_Sparks_Modi
 #logoFile="examplemod.png" #optional
 
 # A text field displayed in the mod UI
-#credits="" #optional
+credits="Whoever Contributes" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
 authors="Sword_Sparks"
