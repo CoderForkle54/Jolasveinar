@@ -5,12 +5,12 @@ import dev.sword_sparks.jolasveinar.block.ShoeBlock;
 import dev.sword_sparks.jolasveinar.block.ShoeBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
@@ -23,15 +23,15 @@ public final class BootsPlacement {
     private BootsPlacement() {}
 
     /**
-     * Every boots item the game can currently hand us: the FOOT_ARMOR tag (leather, chainmail,
-     * iron, golden, diamond, netherite, plus any modded entry in the tag) and anything the game
-     * resolves to the feet slot via the equippable component (covers modded boots that don't
-     * add themselves to the tag).
+     * Every boots item: the FOOT_ARMOR tag (leather, chainmail, iron, golden, diamond, netherite
+     * plus tagged modded boots) and anything whose equippable component targets the feet slot
+     * (modded boots that don't add themselves to the tag).
      */
     private static boolean isBoots(ItemStack stack) {
         if (stack.isEmpty()) return false;
         if (stack.is(ItemTags.FOOT_ARMOR)) return true;
-        return LivingEntity.getEquipmentSlotForItem(stack) == EquipmentSlot.FEET;
+        var equippable = stack.get(DataComponents.EQUIPPABLE);
+        return equippable != null && equippable.slot() == EquipmentSlot.FEET;
     }
 
     public static void onRightClickBlock(PlayerInteractEvent.RightClickBlock event) {
