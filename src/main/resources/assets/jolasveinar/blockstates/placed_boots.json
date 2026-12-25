@@ -1,5 +1,8 @@
 {
   "variants": {
+    "": {
+      "model": "jolasveinar:block/placed_boots"
+    },
     "facing=north,contents=empty":    { "model": "jolasveinar:block/placed_boots" },
     "facing=east,contents=empty":     { "model": "jolasveinar:block/placed_boots", "y": 90 },
     "facing=south,contents=empty":    { "model": "jolasveinar:block/placed_boots", "y": 180 },

@@ -26,6 +26,9 @@
   "command.jolasveinar.status.active": "Night %s of 13 — %s is on his way.",
   "command.jolasveinar.status.inactive": "No Yule night in progress.",
 
+  "jolasveinar.configuration.title": "Jólasveinar Configuration",
+  "jolasveinar.configuration.section.jolasveinar.synced.toml": "Jólasveinar (Synced)",
+
   "jolasveinar.configuration.section.season": "Season",
   "jolasveinar.configuration.section.shoe": "Shoe",
   "jolasveinar.configuration.section.gifts": "Gifts",

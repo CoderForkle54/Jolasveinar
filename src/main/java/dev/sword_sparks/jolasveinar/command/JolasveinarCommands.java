@@ -1,6 +1,7 @@
 package dev.sword_sparks.jolasveinar.command;
 
 import com.mojang.brigadier.CommandDispatcher;
+
 import dev.sword_sparks.jolasveinar.JolasveinarConfig;
 import dev.sword_sparks.jolasveinar.season.SeasonClock;
 import dev.sword_sparks.jolasveinar.season.YuleLad;
@@ -9,6 +10,7 @@ import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.permissions.Permission;
+import net.minecraft.server.permissions.PermissionCheck;
 import net.minecraft.server.permissions.PermissionLevel;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
@@ -19,9 +21,10 @@ public final class JolasveinarCommands {
         CommandDispatcher<CommandSourceStack> dispatcher = event.getDispatcher();
 
         dispatcher.register(Commands.literal("jolasveinar")
-                .requires(src -> src.permissions().hasPermission(
-                        new Permission.HasCommandLevel(
-                                PermissionLevel.byId(JolasveinarConfig.commandPermissionLevel()))))
+                .requires(Commands.hasPermission(
+                        new PermissionCheck.Require(
+                                new Permission.HasCommandLevel(
+                                        PermissionLevel.byId(JolasveinarConfig.commandPermissionLevel())))))
                 .then(Commands.literal("start").executes(ctx -> {
                     ServerLevel level = ctx.getSource().getLevel();
                     SeasonClock.get(level).startAtNextNightfall(level);
