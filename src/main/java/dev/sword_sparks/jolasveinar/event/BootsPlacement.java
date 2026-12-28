@@ -38,7 +38,7 @@ public final class BootsPlacement {
         ItemStack stack = event.getItemStack();
         if (!isBoots(stack)) return;
         // Optional: uncomment to require sneaking, so boots don't hijack chests, doors, etc.
-        // if (!event.getEntity().isShiftKeyDown()) return;
+        if (!event.getEntity().isShiftKeyDown()) return;
 
         Level level = event.getLevel();
         Player player = event.getEntity();
