@@ -26,7 +26,7 @@ feature list.
 | Nightly shoe resolution: offering → gift, bare → potato | 🔧 |
 | Individual Yule Lad behaviours | ⏳ Planned |
 | Jólakötturinn, the Yule Cat | ⏳ Planned |
-| Config: in-game-day cycle vs. real dates | ⏳ Planned |
+| Config: in-game-day cycle vs. real dates | 🔧 |
 
 ## Requirements
 
@@ -57,6 +57,10 @@ first so we don't duplicate work.
 Code: [MIT](LICENSE).
 Art, sound and lang files: © Sword_Sparks (CoderForkle54), all rights reserved
 (unless you choose otherwise).
+
+## Notes
+
+This mod will not just be 26.4 neoforge ports beyond to other loaders are in the works.
 
 ## Acknowledgements
 
