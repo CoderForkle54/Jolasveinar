@@ -1,8 +1,0 @@
-{
-  "parent": "jolasveinar:block/shoe_offering",
-  "textures": {
-    "upper": "minecraft:block/brown_terracotta",
-    "sole": "minecraft:block/white_wool",
-    "particle": "minecraft:block/brown_terracotta"
-  }
-}
