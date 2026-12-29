@@ -1,13 +1,13 @@
 package dev.sword_sparks.jolasveinar;
 
 import com.mojang.logging.LogUtils;
-import dev.sword_sparks.jolasveinar.block.PlacedBootsBlock;
-import dev.sword_sparks.jolasveinar.block.PlacedBootsBlockEntity;
+
 import dev.sword_sparks.jolasveinar.block.ShoeBlock;
 import dev.sword_sparks.jolasveinar.block.ShoeBlockEntity;
 import dev.sword_sparks.jolasveinar.client.ClientSetup;
 import dev.sword_sparks.jolasveinar.command.JolasveinarCommands;
 import dev.sword_sparks.jolasveinar.event.BootsPlacement;
+
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.BlockItem;
@@ -52,15 +52,6 @@ public final class Jolasveinar {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ShoeBlockEntity>> SHOE_ENTITY =
             BLOCK_ENTITIES.register("shoe", () ->
                     new BlockEntityType<>(ShoeBlockEntity::new, Set.of(SHOE.get())));
-
-    // Placed boots: block + block entity only, no item of its own.
-    public static final DeferredBlock<PlacedBootsBlock> PLACED_BOOTS =
-            BLOCKS.registerBlock("placed_boots", PlacedBootsBlock::new, PlacedBootsBlock::defaultProperties);
-
-    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PlacedBootsBlockEntity>> PLACED_BOOTS_ENTITY =
-            BLOCK_ENTITIES.register("placed_boots", () ->
-                    new BlockEntityType<>(PlacedBootsBlockEntity::new, Set.of(PLACED_BOOTS.get())));
-
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> JOLASVEINAR_COLLECTION =
             CREATIVE_MODE_TABS.register("jolasveinar_collection", () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.jolasveinar.collection"))
