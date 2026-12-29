@@ -6,7 +6,6 @@ import dev.sword_sparks.jolasveinar.block.ShoeBlock;
 import dev.sword_sparks.jolasveinar.block.ShoeBlockEntity;
 import dev.sword_sparks.jolasveinar.client.ClientSetup;
 import dev.sword_sparks.jolasveinar.command.JolasveinarCommands;
-import dev.sword_sparks.jolasveinar.event.BootsPlacement;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -69,7 +68,6 @@ public final class Jolasveinar {
         modContainer.registerConfig(ModConfig.Type.SYNCED, JolasveinarConfig.SPEC, "jolasveinar-synced.toml");
 
         NeoForge.EVENT_BUS.addListener(JolasveinarCommands::register);
-        NeoForge.EVENT_BUS.addListener(BootsPlacement::onRightClickBlock);
 
         if (FMLEnvironment.getDist() == Dist.CLIENT) {
             ClientSetup.register(modEventBus);
