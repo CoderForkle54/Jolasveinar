@@ -82,16 +82,6 @@ Adds the Jólasveinar (the thirteen Icelandic Yule Lads), Jólakötturinn the Yu
     ordering="NONE"
     side="BOTH"
 
-# Here's another dependency
-# GeckoLib - required for all GeoEntity models, animations and renderers
-[[dependencies.${mod_id}]]
-    modId="geckolib"
-    type="required"
-    # The minimum version of GeckoLib required, expanded from geckolib_version in gradle.properties
-    versionRange="[${geckolib_version},)"
-    ordering="AFTER"
-    side="BOTH"
-
 # Features are specific properties of the game environment, that you may want to declare you require. This example declares
 # that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't
 # stop your mod loading on the server for example.
