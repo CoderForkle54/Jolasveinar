@@ -51,6 +51,7 @@ public final class Jolasveinar {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ShoeBlockEntity>> SHOE_ENTITY =
             BLOCK_ENTITIES.register("shoe", () ->
                     new BlockEntityType<>(ShoeBlockEntity::new, Set.of(SHOE.get())));
+                    
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> JOLASVEINAR_COLLECTION =
             CREATIVE_MODE_TABS.register("jolasveinar_collection", () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.jolasveinar.collection"))
